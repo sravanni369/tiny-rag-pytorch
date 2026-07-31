@@ -18,12 +18,18 @@ def main() -> None:
     ap.add_argument("--doc", required=True, help="path to a .pdf or .txt file")
     ap.add_argument("question", nargs="+", help="your question")
     ap.add_argument("-k", type=int, default=3, help="passages to return (default 3)")
+    ap.add_argument("--neural", action="store_true",
+                    help="use local Ollama embeddings instead of TF-IDF (slower to index, better recall)")
     args = ap.parse_args()
 
     question = " ".join(args.question)
     text = load_document(args.doc)
     chunks = chunk_text(text, chunk_words=120, overlap=30)
-    retriever = TfidfRetriever(chunks)
+    if args.neural:
+        from rag_lite.ollama_embed import OllamaRetriever
+        retriever = OllamaRetriever(chunks, progress=True)
+    else:
+        retriever = TfidfRetriever(chunks)
 
     print(f"Indexed {len(chunks)} chunks from {args.doc}")
     print(f'Question: "{question}"\n')
