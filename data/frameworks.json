@@ -1,0 +1,59 @@
+{
+  "_credit": "Framework names are established public models (Sinek, Minto, Olson, Driscoll, Campbell, Miller, etc.); one-line summaries written for this project. Selection inspired by a LinkedIn roundup by leadership coach Cicely Simpson.",
+  "frameworks": [
+    {
+      "name": "The Golden Circle (Simon Sinek)",
+      "what": "Start with why, then how, then what. Purpose before plan.",
+      "when": "Rallying a team around a purpose before presenting a plan or pitch; motivating people to buy into a vision.",
+      "action": "Write your why in one sentence, then build the rest of the pitch around it."
+    },
+    {
+      "name": "Minto's Pyramid Principle (Barbara Minto)",
+      "what": "Lead with the answer, support it after. Conclusion first, reasoning second.",
+      "when": "Board meetings and executive updates where senior audiences want the decision first; time-boxed reviews.",
+      "action": "Open your next update with the decision on slide one, then explain the reasoning."
+    },
+    {
+      "name": "ABT: And, But, Therefore (Randy Olson)",
+      "what": "Shared context, a problem, then your solution — in exactly three beats.",
+      "when": "You have one shot to make a single ask clear: a pitch, an email to an exec, a funding request.",
+      "action": "Write the ask as one sentence using and, but, therefore."
+    },
+    {
+      "name": "What, So What, Now What (Driscoll's Reflective Model)",
+      "what": "State the facts, explain the impact, name the next step.",
+      "when": "After a setback, an incident postmortem, or any post-project review that must end in action.",
+      "action": "Run the next debrief with these three questions in order."
+    },
+    {
+      "name": "The STARR Method",
+      "what": "Situation, Task, Action, Result, Reflection.",
+      "when": "Proving impact: performance reviews, interviews, investor updates where evidence matters.",
+      "action": "Draft the review with the five steps before writing anything else."
+    },
+    {
+      "name": "The 3-Act Structure",
+      "what": "Setup, conflict, resolution.",
+      "when": "Holding a five-minute update or a full keynote together as one arc.",
+      "action": "Map the presentation into three acts before building a single slide."
+    },
+    {
+      "name": "The Hero's Journey (Joseph Campbell)",
+      "what": "A call to action, a struggle, a transformation.",
+      "when": "Sparingly - a turnaround story, a major pivot, genuine change over time.",
+      "action": "Save it for the moment the story is truly about transformation."
+    },
+    {
+      "name": "The StoryBrand Framework (Donald Miller)",
+      "what": "Make the audience the hero; you are the guide, not the star.",
+      "when": "You need the team or customers to carry the message themselves; product launches, change comms.",
+      "action": "Rewrite the announcement with the audience as the hero."
+    },
+    {
+      "name": "The C.H.A.I.R. Leadership Model (Cicely Simpson)",
+      "what": "Champion yourself, Honesty, Adaptability, Impact, Regrets.",
+      "when": "Leading yourself before leading others; personal decisions and self-review.",
+      "action": "Pick one letter and apply it to a decision you face this week."
+    }
+  ]
+}
